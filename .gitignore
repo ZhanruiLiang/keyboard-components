@@ -1,0 +1,19 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# CAD temporary & backup files
+*.bak
+*.tmp
+*.FCStd1
+*.FCBak
+*.lck
+*.lock

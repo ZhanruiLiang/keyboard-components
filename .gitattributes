@@ -1,0 +1,6 @@
+# Auto-detect text files and normalize line endings
+* text=auto
+
+# Treat STEP CAD models as binary to avoid CRLF rewriting and noisy diffs
+*.step binary
+*.stp binary
